@@ -1,13 +1,137 @@
+<!-- index.html -->
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>GitHub Gist Embed</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>My Gist Notes</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:Arial, sans-serif;
+      background:#f4f6f9;
+      padding:40px;
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom:40px;
+      color:#222;
+    }
+
+    .notes-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:24px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .card{
+      background:white;
+      padding:24px;
+      border-radius:14px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.08);
+      transition:0.3s ease;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card h2{
+      margin-bottom:16px;
+      color:#111;
+    }
+
+    .card p{
+      color:#555;
+      line-height:1.6;
+      margin-bottom:20px;
+    }
+
+    .buttons{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      text-decoration:none;
+      padding:10px 16px;
+      border-radius:8px;
+      font-size:14px;
+      transition:0.2s;
+    }
+
+    .view-btn{
+      background:#2563eb;
+      color:white;
+    }
+
+    .view-btn:hover{
+      background:#1d4ed8;
+    }
+
+    .github-btn{
+      background:#24292e;
+      color:white;
+    }
+
+    .github-btn:hover{
+      background:#111827;
+    }
+
+  </style>
 </head>
+
 <body>
 
-<h1>My AI Engineering Notes</h1>
+  <h1>My Gist Notes</h1>
 
-<script src="https://gist.github.com/NithinU2802/50357c1b42ba64beb4ab574200b3938d.js"></script>
+  <div class="notes-grid">
+
+    <div class="card">
+
+      <h2>AI-Powered Support Ticket Classifier</h2>
+
+      <p>
+        Covers structured outputs,
+        PII redaction, prompt injection detection,
+        retries, validation, and cost tracking.
+      </p>
+
+      <div class="buttons">
+
+        <a
+          href="ai-powered-app.html"
+          class="btn view-btn"
+        >
+          View Notes
+        </a>
+
+        <a
+          href="https://gist.github.com/NithinU2802/50357c1b42ba64beb4ab574200b3938d"
+          target="_blank"
+          class="btn github-btn"
+        >
+          View in GitHub
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
 
 </body>
 </html>
